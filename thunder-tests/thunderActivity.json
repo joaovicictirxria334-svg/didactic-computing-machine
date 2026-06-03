@@ -1,0 +1,24 @@
+[
+    {
+        "_id": "4feea0c1-c3db-4195-9589-2b4e68bdcbc0",
+        "colId": "history",
+        "containerId": "",
+        "name": "https://www.thunderclient.com/welcome",
+        "url": "https://www.thunderclient.com/welcome",
+        "method": "DELETE",
+        "sortNum": 0,
+        "created": "2026-06-03T06:07:14.992Z",
+        "modified": "2026-06-03T06:09:44.296Z",
+        "headers": [],
+        "preReq": {
+            "runRequests": [
+                {
+                    "reqId": "ddd04a9d-e186-4e71-a36e-4e21c2a43ebe",
+                    "colId": "history",
+                    "triggerCondition": "run-var-value",
+                    "triggerValue": "{{variable}}>5"
+                }
+            ]
+        }
+    }
+]
